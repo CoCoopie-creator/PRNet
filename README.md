@@ -1,4 +1,4 @@
-# PRNet: Adaptive Periodicity Perception and Channel Remodulation for Multivariate Time Series Forecasting
+# PRNet: An efficient network integrating adaptive periodicity perception and channel remodulation for multivariate time series forecasting
 
 This is the official implementation of PRNet.
 
