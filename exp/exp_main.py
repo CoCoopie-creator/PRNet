@@ -1,6 +1,8 @@
 from data_provider.data_factory import data_provider
 from exp.exp_basic import Exp_Basic
-from models import PRNet
+from models import PRNet, PRNet_no_CA, PRNet_no_Gate, PRNet_no_Cycle, PRNet_CBAM_style,PRNet_GatingVisualization,PRNet_Sigmoid
+from models.baselines import patchtst as PatchTST
+from models.baselines import itransformer as iTransformer
 from utils.tools import EarlyStopping, adjust_learning_rate, visual, test_params_flop
 from utils.metrics import metric
 
@@ -27,6 +29,14 @@ class Exp_Main(Exp_Basic):
     def _build_model(self):
         model_dict = {
             'PRNet': PRNet,
+            'PRNet_no_CA': PRNet_no_CA,
+            'PRNet_no_Gate': PRNet_no_Gate,
+            'PRNet_no_Cycle': PRNet_no_Cycle,
+            'PRNet_CBAM_style': PRNet_CBAM_style,
+            'PRNet_Sigmoid': PRNet_Sigmoid,
+            'PRNet_GatingVisualization': PRNet_GatingVisualization,
+            'PatchTST': PatchTST,
+            'iTransformer': iTransformer,
         }
         model = model_dict[self.args.model].Model(self.args).float()
 

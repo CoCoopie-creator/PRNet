@@ -53,13 +53,19 @@ parser.add_argument('--decomposition', type=int, default=0, help='decomposition;
 parser.add_argument('--kernel_size', type=int, default=25, help='decomposition-kernel')
 parser.add_argument('--individual', type=int, default=0, help='individual head; True 1 False 0')
 
+# iTransformer
+parser.add_argument('--class_strategy', type=str, default='projection',
+                    help='iTransformer token classification strategy')
+parser.add_argument('--use_norm', type=int, default=1,
+                    help='iTransformer input normalization; True 1 False 0')
+
 # SegRNN
 parser.add_argument('--rnn_type', default='gru', help='rnn_type')
 parser.add_argument('--dec_way', default='pmf', help='decode way')
 parser.add_argument('--seg_len', type=int, default=48, help='segment length')
 parser.add_argument('--channel_id', type=int, default=1, help='Whether to enable channel position encoding')
 
-# Formers 
+# Formers
 parser.add_argument('--embed_type', type=int, default=0, help='0: default 1: value embedding + temporal embedding + positional embedding 2: value embedding + temporal embedding 3: value embedding + positional embedding 4: value embedding')
 parser.add_argument('--enc_in', type=int, default=7, help='encoder input size') # DLinear with --individual, use this hyperparameter as the number of channels
 parser.add_argument('--dec_in', type=int, default=7, help='decoder input size')
