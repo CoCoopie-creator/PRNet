@@ -1,0 +1,283 @@
+nohup: ignoring input
+Output: /root/autodl-tmp/PRNet/M4_Validation_Experiment/runs/20261217_173509_090864_all_seed2026
+>>>> Using Model: PRNet (Full Version) <<<<
+Yearly selection split: {'seq_len': 12, 'pred_len': 6, 'enc_in': 1, 'cycle': 1, 'd_model': 512, 'dropout': 0.0, 'use_revin': True, 'reduction': 4, 'gate_activation': 'relu', 'learning_rate': 0.001, 'training_series': 23000, 'validation_series': 23000, 'validation_windows': 23000, 'short_training_only_series': 0, 'excluded_from_training': 0}
+Yearly selection epoch 1: train=11.062213 val=14.221768 seconds=2.7 best validation
+Yearly selection epoch 2: train=9.649455 val=14.065072 seconds=1.8 best validation
+Yearly selection epoch 3: train=9.605915 val=13.912846 seconds=2.0 best validation
+Yearly selection epoch 4: train=9.429348 val=13.768401 seconds=1.8 best validation
+Yearly selection epoch 5: train=9.338959 val=13.764546 seconds=1.8 best validation
+Yearly selection epoch 6: train=9.231086 val=13.845946 seconds=1.9
+Yearly selection epoch 7: train=9.237785 val=13.820078 seconds=2.0
+Yearly selection epoch 8: train=9.311372 val=13.680295 seconds=2.1 best validation
+Yearly selection epoch 9: train=9.215398 val=13.682407 seconds=1.8
+Yearly selection epoch 10: train=9.294223 val=13.738747 seconds=2.1
+Yearly selection epoch 11: train=9.187927 val=13.663122 seconds=2.0 best validation
+Yearly selection epoch 12: train=9.275324 val=13.781154 seconds=2.0
+Yearly selection epoch 13: train=9.141925 val=13.742956 seconds=2.1
+Yearly selection epoch 14: train=9.176369 val=13.677559 seconds=2.2
+Yearly selection epoch 15: train=9.184527 val=13.807610 seconds=2.1
+Yearly selection epoch 16: train=9.150232 val=13.692140 seconds=2.0
+>>>> Using Model: PRNet (Full Version) <<<<
+Yearly refit: 11 epochs on 23000 full training histories
+Yearly refit epoch 1/11: train=10.227374 seconds=1.8
+Yearly refit epoch 2/11: train=9.465157 seconds=1.7
+Yearly refit epoch 3/11: train=9.468257 seconds=1.9
+Yearly refit epoch 4/11: train=9.373187 seconds=1.9
+Yearly refit epoch 5/11: train=9.424162 seconds=1.7
+Yearly refit epoch 6/11: train=9.321021 seconds=1.6
+Yearly refit epoch 7/11: train=9.181752 seconds=1.5
+Yearly refit epoch 8/11: train=9.235463 seconds=1.7
+Yearly refit epoch 9/11: train=9.277174 seconds=1.7
+Yearly refit epoch 10/11: train=9.228895 seconds=1.6
+Yearly refit epoch 11/11: train=9.067619 seconds=1.7
+>>>> Using Model: PRNet (Full Version) <<<<
+Quarterly selection split: {'seq_len': 16, 'pred_len': 8, 'enc_in': 1, 'cycle': 4, 'd_model': 512, 'dropout': 0.0, 'use_revin': True, 'reduction': 4, 'gate_activation': 'relu', 'learning_rate': 0.001, 'training_series': 24000, 'validation_series': 24000, 'validation_windows': 24000, 'short_training_only_series': 0, 'excluded_from_training': 0}
+Quarterly selection epoch 1: train=8.289015 val=11.130180 seconds=1.8 best validation
+Quarterly selection epoch 2: train=8.027737 val=11.083688 seconds=1.9 best validation
+Quarterly selection epoch 3: train=7.773028 val=10.918197 seconds=2.2 best validation
+Quarterly selection epoch 4: train=7.866566 val=10.847659 seconds=2.2 best validation
+Quarterly selection epoch 5: train=7.677687 val=10.763582 seconds=2.3 best validation
+Quarterly selection epoch 6: train=7.597464 val=10.694265 seconds=2.4 best validation
+Quarterly selection epoch 7: train=7.611871 val=10.797175 seconds=2.1
+Quarterly selection epoch 8: train=7.565892 val=10.690414 seconds=2.4 best validation
+Quarterly selection epoch 9: train=7.626103 val=10.657669 seconds=2.3 best validation
+Quarterly selection epoch 10: train=7.640585 val=10.669288 seconds=2.3
+Quarterly selection epoch 11: train=7.559146 val=10.647835 seconds=2.1 best validation
+Quarterly selection epoch 12: train=7.627996 val=10.629818 seconds=2.1 best validation
+Quarterly selection epoch 13: train=7.524197 val=10.630627 seconds=2.0
+Quarterly selection epoch 14: train=7.577715 val=10.654783 seconds=2.1
+Quarterly selection epoch 15: train=7.556357 val=10.655599 seconds=1.7
+Quarterly selection epoch 16: train=7.496890 val=10.608047 seconds=2.2 best validation
+Quarterly selection epoch 17: train=7.549242 val=10.600870 seconds=2.0 best validation
+Quarterly selection epoch 18: train=7.592534 val=10.601019 seconds=2.0
+Quarterly selection epoch 19: train=7.562943 val=10.610777 seconds=1.9
+Quarterly selection epoch 20: train=7.500265 val=10.590112 seconds=2.3 best validation
+Quarterly selection epoch 21: train=7.487330 val=10.607388 seconds=2.2
+Quarterly selection epoch 22: train=7.549194 val=10.608023 seconds=2.1
+Quarterly selection epoch 23: train=7.615660 val=10.607840 seconds=1.7
+Quarterly selection epoch 24: train=7.484082 val=10.607098 seconds=2.0
+Quarterly selection epoch 25: train=7.439764 val=10.613936 seconds=1.9
+>>>> Using Model: PRNet (Full Version) <<<<
+Quarterly refit: 20 epochs on 24000 full training histories
+Quarterly refit epoch 1/20: train=7.655090 seconds=2.0
+Quarterly refit epoch 2/20: train=7.323464 seconds=2.1
+Quarterly refit epoch 3/20: train=7.166767 seconds=2.0
+Quarterly refit epoch 4/20: train=7.300112 seconds=2.0
+Quarterly refit epoch 5/20: train=7.078848 seconds=1.9
+Quarterly refit epoch 6/20: train=7.084499 seconds=2.0
+Quarterly refit epoch 7/20: train=7.086156 seconds=2.0
+Quarterly refit epoch 8/20: train=7.039352 seconds=1.8
+Quarterly refit epoch 9/20: train=6.960580 seconds=1.6
+Quarterly refit epoch 10/20: train=7.028214 seconds=1.9
+Quarterly refit epoch 11/20: train=6.989086 seconds=1.9
+Quarterly refit epoch 12/20: train=6.974122 seconds=1.9
+Quarterly refit epoch 13/20: train=6.885725 seconds=1.6
+Quarterly refit epoch 14/20: train=7.007589 seconds=1.9
+Quarterly refit epoch 15/20: train=6.999218 seconds=2.0
+Quarterly refit epoch 16/20: train=6.885734 seconds=2.0
+Quarterly refit epoch 17/20: train=6.897425 seconds=1.9
+Quarterly refit epoch 18/20: train=7.033906 seconds=1.6
+Quarterly refit epoch 19/20: train=6.913805 seconds=2.0
+Quarterly refit epoch 20/20: train=6.893047 seconds=1.9
+>>>> Using Model: PRNet (Full Version) <<<<
+Monthly selection split: {'seq_len': 36, 'pred_len': 18, 'enc_in': 1, 'cycle': 12, 'd_model': 512, 'dropout': 0.0, 'use_revin': True, 'reduction': 4, 'gate_activation': 'relu', 'learning_rate': 0.001, 'training_series': 48000, 'validation_series': 48000, 'validation_windows': 48000, 'short_training_only_series': 0, 'excluded_from_training': 0}
+Monthly selection epoch 1: train=9.115214 val=13.043225 seconds=4.3 best validation
+Monthly selection epoch 2: train=8.557810 val=13.068042 seconds=4.4
+Monthly selection epoch 3: train=8.485053 val=12.641669 seconds=3.6 best validation
+Monthly selection epoch 4: train=8.370365 val=12.686749 seconds=4.6
+Monthly selection epoch 5: train=8.295703 val=12.491620 seconds=4.4 best validation
+Monthly selection epoch 6: train=8.287001 val=12.518220 seconds=2.7
+Monthly selection epoch 7: train=8.096025 val=12.613089 seconds=2.7
+Monthly selection epoch 8: train=8.120084 val=12.266546 seconds=2.6 best validation
+Monthly selection epoch 9: train=8.076579 val=12.318208 seconds=2.6
+Monthly selection epoch 10: train=8.023738 val=12.421574 seconds=3.7
+Monthly selection epoch 11: train=7.982164 val=12.282634 seconds=4.3
+Monthly selection epoch 12: train=8.030380 val=12.345478 seconds=4.5
+Monthly selection epoch 13: train=7.935955 val=12.370675 seconds=4.1
+>>>> Using Model: PRNet (Full Version) <<<<
+Monthly refit: 8 epochs on 48000 full training histories
+Monthly refit epoch 1/8: train=8.549781 seconds=3.8
+Monthly refit epoch 2/8: train=8.064232 seconds=3.7
+Monthly refit epoch 3/8: train=7.934815 seconds=3.6
+Monthly refit epoch 4/8: train=7.938618 seconds=3.5
+Monthly refit epoch 5/8: train=7.836517 seconds=3.7
+Monthly refit epoch 6/8: train=7.838860 seconds=3.1
+Monthly refit epoch 7/8: train=7.667578 seconds=2.4
+Monthly refit epoch 8/8: train=7.653145 seconds=3.9
+>>>> Using Model: PRNet (Full Version) <<<<
+Weekly selection split: {'seq_len': 26, 'pred_len': 13, 'enc_in': 1, 'cycle': 52, 'd_model': 512, 'dropout': 0.0, 'use_revin': True, 'reduction': 4, 'gate_activation': 'relu', 'learning_rate': 0.001, 'training_series': 359, 'validation_series': 359, 'validation_windows': 359, 'short_training_only_series': 0, 'excluded_from_training': 0}
+Weekly selection epoch 1: train=14.538293 val=10.027211 seconds=0.0 best validation
+Weekly selection epoch 2: train=10.579787 val=8.811342 seconds=0.0 best validation
+Weekly selection epoch 3: train=10.219931 val=8.271523 seconds=0.0 best validation
+Weekly selection epoch 4: train=9.860549 val=8.158823 seconds=0.0 best validation
+Weekly selection epoch 5: train=10.154330 val=8.127049 seconds=0.0 best validation
+Weekly selection epoch 6: train=10.118989 val=8.087366 seconds=0.0 best validation
+Weekly selection epoch 7: train=10.225973 val=7.968238 seconds=0.0 best validation
+Weekly selection epoch 8: train=9.056241 val=7.966865 seconds=0.0 best validation
+Weekly selection epoch 9: train=9.179358 val=7.959589 seconds=0.0 best validation
+Weekly selection epoch 10: train=8.602909 val=7.951644 seconds=0.0 best validation
+Weekly selection epoch 11: train=8.905873 val=7.942911 seconds=0.0 best validation
+Weekly selection epoch 12: train=9.056615 val=7.940182 seconds=0.0 best validation
+Weekly selection epoch 13: train=9.200752 val=7.943368 seconds=0.0
+Weekly selection epoch 14: train=8.747491 val=7.944898 seconds=0.0
+Weekly selection epoch 15: train=9.067974 val=7.942406 seconds=0.0
+Weekly selection epoch 16: train=8.554544 val=7.940587 seconds=0.0
+Weekly selection epoch 17: train=9.151534 val=7.934791 seconds=0.0 best validation
+Weekly selection epoch 18: train=9.960009 val=7.931634 seconds=0.0 best validation
+Weekly selection epoch 19: train=9.757450 val=7.928687 seconds=0.0 best validation
+Weekly selection epoch 20: train=8.420769 val=7.926448 seconds=0.0 best validation
+Weekly selection epoch 21: train=8.590333 val=7.923631 seconds=0.0 best validation
+Weekly selection epoch 22: train=8.753787 val=7.920817 seconds=0.0 best validation
+Weekly selection epoch 23: train=8.959821 val=7.919303 seconds=0.0 best validation
+Weekly selection epoch 24: train=8.408118 val=7.918618 seconds=0.0 best validation
+Weekly selection epoch 25: train=8.729130 val=7.918249 seconds=0.0 best validation
+Weekly selection epoch 26: train=8.156352 val=7.918062 seconds=0.0 best validation
+Weekly selection epoch 27: train=8.840813 val=7.917757 seconds=0.0 best validation
+Weekly selection epoch 28: train=8.816876 val=7.917660 seconds=0.0 best validation
+Weekly selection epoch 29: train=8.714086 val=7.917712 seconds=0.0
+Weekly selection epoch 30: train=8.698533 val=7.917855 seconds=0.0
+>>>> Using Model: PRNet (Full Version) <<<<
+Weekly refit: 28 epochs on 359 full training histories
+Weekly refit epoch 1/28: train=14.357972 seconds=0.0
+Weekly refit epoch 2/28: train=10.917996 seconds=0.0
+Weekly refit epoch 3/28: train=10.114537 seconds=0.0
+Weekly refit epoch 4/28: train=10.456272 seconds=0.0
+Weekly refit epoch 5/28: train=10.374544 seconds=0.0
+Weekly refit epoch 6/28: train=10.292566 seconds=0.0
+Weekly refit epoch 7/28: train=9.310768 seconds=0.0
+Weekly refit epoch 8/28: train=8.862129 seconds=0.0
+Weekly refit epoch 9/28: train=9.647650 seconds=0.0
+Weekly refit epoch 10/28: train=9.006431 seconds=0.0
+Weekly refit epoch 11/28: train=8.831068 seconds=0.0
+Weekly refit epoch 12/28: train=8.559603 seconds=0.0
+Weekly refit epoch 13/28: train=8.759418 seconds=0.0
+Weekly refit epoch 14/28: train=10.146897 seconds=0.0
+Weekly refit epoch 15/28: train=9.359344 seconds=0.0
+Weekly refit epoch 16/28: train=8.330888 seconds=0.0
+Weekly refit epoch 17/28: train=8.653926 seconds=0.0
+Weekly refit epoch 18/28: train=8.866767 seconds=0.0
+Weekly refit epoch 19/28: train=9.570133 seconds=0.0
+Weekly refit epoch 20/28: train=9.029199 seconds=0.0
+Weekly refit epoch 21/28: train=7.974884 seconds=0.0
+Weekly refit epoch 22/28: train=8.681847 seconds=0.0
+Weekly refit epoch 23/28: train=8.133460 seconds=0.0
+Weekly refit epoch 24/28: train=9.297482 seconds=0.0
+Weekly refit epoch 25/28: train=8.864222 seconds=0.0
+Weekly refit epoch 26/28: train=8.879988 seconds=0.0
+Weekly refit epoch 27/28: train=8.552541 seconds=0.0
+Weekly refit epoch 28/28: train=8.435701 seconds=0.0
+>>>> Using Model: PRNet (Full Version) <<<<
+Daily selection split: {'seq_len': 28, 'pred_len': 14, 'enc_in': 1, 'cycle': 7, 'd_model': 512, 'dropout': 0.0, 'use_revin': True, 'reduction': 4, 'gate_activation': 'relu', 'learning_rate': 0.001, 'training_series': 4227, 'validation_series': 4227, 'validation_windows': 4227, 'short_training_only_series': 0, 'excluded_from_training': 0}
+Daily selection epoch 1: train=3.079321 val=3.055724 seconds=0.3 best validation
+Daily selection epoch 2: train=2.615949 val=2.943126 seconds=0.3 best validation
+Daily selection epoch 3: train=2.616613 val=2.964566 seconds=0.3
+Daily selection epoch 4: train=2.654421 val=2.917739 seconds=0.3 best validation
+Daily selection epoch 5: train=2.529782 val=2.900393 seconds=0.3 best validation
+Daily selection epoch 6: train=2.679816 val=2.893964 seconds=0.3 best validation
+Daily selection epoch 7: train=2.453553 val=2.880123 seconds=0.3 best validation
+Daily selection epoch 8: train=2.595777 val=2.887265 seconds=0.3
+Daily selection epoch 9: train=2.451914 val=2.888329 seconds=0.3
+Daily selection epoch 10: train=2.423005 val=2.916470 seconds=0.3
+Daily selection epoch 11: train=2.465372 val=2.893510 seconds=0.3
+Daily selection epoch 12: train=2.514276 val=2.871091 seconds=0.3 best validation
+Daily selection epoch 13: train=2.363780 val=2.859393 seconds=0.3 best validation
+Daily selection epoch 14: train=2.464112 val=2.864084 seconds=0.3
+Daily selection epoch 15: train=2.426996 val=2.860744 seconds=0.3
+Daily selection epoch 16: train=2.435143 val=2.859113 seconds=0.3 best validation
+Daily selection epoch 17: train=2.398638 val=2.854443 seconds=0.4 best validation
+Daily selection epoch 18: train=2.485705 val=2.844491 seconds=0.4 best validation
+Daily selection epoch 19: train=2.465597 val=2.849832 seconds=0.3
+Daily selection epoch 20: train=2.506823 val=2.850708 seconds=0.3
+Daily selection epoch 21: train=2.453621 val=2.853131 seconds=0.3
+Daily selection epoch 22: train=2.582434 val=2.855959 seconds=0.3
+Daily selection epoch 23: train=2.485778 val=2.856959 seconds=0.3
+>>>> Using Model: PRNet (Full Version) <<<<
+Daily refit: 18 epochs on 4227 full training histories
+Daily refit epoch 1/18: train=2.996421 seconds=0.3
+Daily refit epoch 2/18: train=2.631879 seconds=0.3
+Daily refit epoch 3/18: train=2.727787 seconds=0.3
+Daily refit epoch 4/18: train=2.610088 seconds=0.3
+Daily refit epoch 5/18: train=2.442187 seconds=0.2
+Daily refit epoch 6/18: train=2.629167 seconds=0.2
+Daily refit epoch 7/18: train=2.569966 seconds=0.2
+Daily refit epoch 8/18: train=2.503570 seconds=0.2
+Daily refit epoch 9/18: train=2.479429 seconds=0.2
+Daily refit epoch 10/18: train=2.506555 seconds=0.2
+Daily refit epoch 11/18: train=2.508460 seconds=0.2
+Daily refit epoch 12/18: train=2.535182 seconds=0.2
+Daily refit epoch 13/18: train=2.529636 seconds=0.2
+Daily refit epoch 14/18: train=2.423888 seconds=0.3
+Daily refit epoch 15/18: train=2.436896 seconds=0.3
+Daily refit epoch 16/18: train=2.480517 seconds=0.2
+Daily refit epoch 17/18: train=2.453407 seconds=0.2
+Daily refit epoch 18/18: train=2.473444 seconds=0.2
+>>>> Using Model: PRNet (Full Version) <<<<
+Hourly selection split: {'seq_len': 96, 'pred_len': 48, 'enc_in': 1, 'cycle': 24, 'd_model': 512, 'dropout': 0.0, 'use_revin': True, 'reduction': 4, 'gate_activation': 'relu', 'learning_rate': 0.001, 'training_series': 414, 'validation_series': 414, 'validation_windows': 414, 'short_training_only_series': 0, 'excluded_from_training': 0}
+Hourly selection epoch 1: train=28.232049 val=23.490844 seconds=0.0 best validation
+Hourly selection epoch 2: train=21.136552 val=23.175618 seconds=0.0 best validation
+Hourly selection epoch 3: train=21.085689 val=21.404006 seconds=0.0 best validation
+Hourly selection epoch 4: train=19.612300 val=21.193732 seconds=0.0 best validation
+Hourly selection epoch 5: train=19.630508 val=20.802217 seconds=0.0 best validation
+Hourly selection epoch 6: train=18.486469 val=20.168046 seconds=0.0 best validation
+Hourly selection epoch 7: train=18.563427 val=19.825944 seconds=0.0 best validation
+Hourly selection epoch 8: train=17.850282 val=19.507363 seconds=0.0 best validation
+Hourly selection epoch 9: train=17.622700 val=19.240501 seconds=0.0 best validation
+Hourly selection epoch 10: train=17.279181 val=18.947946 seconds=0.0 best validation
+Hourly selection epoch 11: train=17.359822 val=18.739282 seconds=0.0 best validation
+Hourly selection epoch 12: train=16.774441 val=18.618420 seconds=0.0 best validation
+Hourly selection epoch 13: train=17.019127 val=18.597568 seconds=0.0 best validation
+Hourly selection epoch 14: train=17.273533 val=18.660337 seconds=0.0
+Hourly selection epoch 15: train=17.417263 val=18.591417 seconds=0.0 best validation
+Hourly selection epoch 16: train=17.057653 val=18.440057 seconds=0.0 best validation
+Hourly selection epoch 17: train=16.909653 val=18.350541 seconds=0.0 best validation
+Hourly selection epoch 18: train=16.183008 val=18.278245 seconds=0.0 best validation
+Hourly selection epoch 19: train=16.423706 val=18.237050 seconds=0.0 best validation
+Hourly selection epoch 20: train=16.899961 val=18.201602 seconds=0.0 best validation
+Hourly selection epoch 21: train=16.551018 val=18.167048 seconds=0.0 best validation
+Hourly selection epoch 22: train=16.762275 val=18.139016 seconds=0.0 best validation
+Hourly selection epoch 23: train=16.277984 val=18.115352 seconds=0.0 best validation
+Hourly selection epoch 24: train=16.778008 val=18.099522 seconds=0.0 best validation
+Hourly selection epoch 25: train=15.848412 val=18.089901 seconds=0.0 best validation
+Hourly selection epoch 26: train=16.466740 val=18.081537 seconds=0.0 best validation
+Hourly selection epoch 27: train=16.468584 val=18.077227 seconds=0.0 best validation
+Hourly selection epoch 28: train=16.309226 val=18.073699 seconds=0.0 best validation
+Hourly selection epoch 29: train=16.845028 val=18.070502 seconds=0.0 best validation
+Hourly selection epoch 30: train=16.719973 val=18.068932 seconds=0.0 best validation
+>>>> Using Model: PRNet (Full Version) <<<<
+Hourly refit: 30 epochs on 414 full training histories
+Hourly refit epoch 1/30: train=28.043060 seconds=0.0
+Hourly refit epoch 2/30: train=21.982725 seconds=0.0
+Hourly refit epoch 3/30: train=20.688493 seconds=0.0
+Hourly refit epoch 4/30: train=19.432810 seconds=0.0
+Hourly refit epoch 5/30: train=19.179827 seconds=0.0
+Hourly refit epoch 6/30: train=18.569474 seconds=0.0
+Hourly refit epoch 7/30: train=18.488877 seconds=0.0
+Hourly refit epoch 8/30: train=17.701304 seconds=0.0
+Hourly refit epoch 9/30: train=17.916411 seconds=0.0
+Hourly refit epoch 10/30: train=17.382449 seconds=0.0
+Hourly refit epoch 11/30: train=16.882021 seconds=0.0
+Hourly refit epoch 12/30: train=16.717377 seconds=0.0
+Hourly refit epoch 13/30: train=16.470929 seconds=0.0
+Hourly refit epoch 14/30: train=16.922283 seconds=0.0
+Hourly refit epoch 15/30: train=16.774113 seconds=0.0
+Hourly refit epoch 16/30: train=16.574905 seconds=0.0
+Hourly refit epoch 17/30: train=16.726083 seconds=0.0
+Hourly refit epoch 18/30: train=16.506530 seconds=0.0
+Hourly refit epoch 19/30: train=16.628380 seconds=0.0
+Hourly refit epoch 20/30: train=15.703961 seconds=0.0
+Hourly refit epoch 21/30: train=15.960619 seconds=0.0
+Hourly refit epoch 22/30: train=16.131609 seconds=0.0
+Hourly refit epoch 23/30: train=16.558916 seconds=0.0
+Hourly refit epoch 24/30: train=16.275551 seconds=0.0
+Hourly refit epoch 25/30: train=16.944309 seconds=0.0
+Hourly refit epoch 26/30: train=16.418079 seconds=0.0
+Hourly refit epoch 27/30: train=16.421784 seconds=0.0
+Hourly refit epoch 28/30: train=16.735159 seconds=0.0
+Hourly refit epoch 29/30: train=16.477088 seconds=0.0
+Hourly refit epoch 30/30: train=15.979831 seconds=0.0
+PRNet
+smape: {'Yearly': 13.44, 'Quarterly': 10.022, 'Monthly': 12.926, 'Others': 4.701, 'Average': 11.936}
+mape: {'Yearly': 16.282, 'Quarterly': 11.329, 'Monthly': 15.103, 'Others': 5.998, 'Average': 14.013}
+mase: {'Yearly': 3.042, 'Quarterly': 1.169, 'Monthly': 0.95, 'Others': 3.224, 'Average': 1.597}
+owa: {'Yearly': 0.794, 'Quarterly': 0.881, 'Monthly': 0.894, 'Others': 1.003, 'Average': 0.858}
